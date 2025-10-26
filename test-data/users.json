@@ -1,0 +1,8 @@
+{
+  "good": { "email": "good@email.com", "password": "goodpassword" },
+  "no_permission": { "email": "nopermission@email.com", "password": "goodpassword" },
+  "invalid_email": { "email": "abc@", "password": "goodpassword" },
+  "wrong_password": { "email": "good@email.com", "password": "badpassword" },
+  "empty_password": { "email": "good@email.com", "password": "" },
+  "too_long_password": { "email": "good@email.com", "password": "abcdefghijklmnopqrstuvwxyz012345679abcdefghijklmnopqrstuvwxyz012345679" }
+}
